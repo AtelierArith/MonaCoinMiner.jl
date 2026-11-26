@@ -1,0 +1,31 @@
+name = "MonaCoinMiner"
+uuid = "c3c5c7a7-87b0-4588-aa72-318552e7ad97"
+version = "0.1.0"
+authors = ["Satoshi Terasaki"]
+license = "GPL-3.0-or-later"
+
+[deps]
+JSON = "682c06a0-de6a-54ab-a142-c8b1cf79cde6"
+SHA = "ea8e919c-243c-51af-8825-aaa63cd721ce"
+SIMD = "fdea26ae-647d-5447-a871-4b548cad5224"
+Sockets = "6462fe0b-24de-5631-8697-dd941f90decc"
+StaticArrays = "90137ffa-7385-5640-81b9-e52037218182"
+
+[compat]
+julia = "1.11"
+Aqua = "0.8"
+JSON = "1"
+Random = "1.11"
+SHA = "0.7.0, 1"
+SIMD = "3.7.2"
+Sockets = "1.11.0"
+StaticArrays = "1.9.18"
+Test = "1.11"
+
+[extras]
+Aqua = "4c88cf16-eb10-579e-8560-4a9242c79595"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
+
+[targets]
+test = ["Aqua", "Random", "Test"]
